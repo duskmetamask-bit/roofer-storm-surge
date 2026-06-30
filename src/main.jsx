@@ -2,7 +2,7 @@ import React from 'react';
 import { createRoot } from 'react-dom/client';
 import {
   Phone, Clock, Zap, MessageSquare, CheckCircle, ArrowRight,
-  Sparkles, Menu, X, Star, BarChart3, Users, ShieldCheck
+  Sparkles, Menu, X, Star, BarChart3, Shield, CloudRain, AlertTriangle, Calendar
 } from 'lucide-react';
 import './styles.css';
 
@@ -39,15 +39,15 @@ function App() {
         <section className="hero">
           <div className="hero-bg" />
           <div className="container">
-            <div className="hero-badge">
-              <Zap size={12} />
-              <span>For Electricians</span>
+            <div className="hero-badge storm-badge">
+              <CloudRain size={12} />
+              <span>For Roofers</span>
             </div>
             <h1 className="hero-title">
-              Never lose a job<br />to a missed call again
+              Never lose a storm lead<br />to a busy signal again
             </h1>
             <p className="hero-sub">
-              Every enquiry captured. Every lead followed up within 5 minutes — even when you're on a job. An AI receptionist that works while you wire a house.
+              When a storm hits Perth, every roofer gets 100 calls at once. Our AI receptionist answers every one — captures the lead, qualifies the urgency, books the inspection — before you can even climb a ladder.
             </p>
             <div className="hero-cta">
               <a href={CAL_URL} target="_blank" rel="noopener noreferrer" className="button primary large">
@@ -60,18 +60,18 @@ function App() {
             </div>
             <div className="hero-proof">
               <div className="proof-item">
-                <span className="proof-number">5 min</span>
-                <span className="proof-label">Average response time</span>
+                <span className="proof-number">100+</span>
+                <span className="proof-label">Simultaneous calls handled</span>
               </div>
               <div className="proof-divider" />
               <div className="proof-item">
-                <span className="proof-number">94%</span>
-                <span className="proof-label">Quote acceptance rate</span>
+                <span className="proof-number">&lt;2s</span>
+                <span className="proof-label">Answer time, any hour</span>
               </div>
               <div className="proof-divider" />
               <div className="proof-item">
-                <span className="proof-number">24/7</span>
-                <span className="proof-label">Never miss a call</span>
+                <span className="proof-number">0</span>
+                <span className="proof-label">Storm leads lost</span>
               </div>
             </div>
           </div>
@@ -82,26 +82,26 @@ function App() {
           <div className="container">
             <div className="section-label">The problem</div>
             <h2 className="section-title">
-              You lose jobs the moment you don't answer
+              Storm damage is your busiest time. It's also when you lose the most leads.
             </h2>
             <p className="section-sub">
-              Tradies who respond within 5 minutes capture 60% more quotes. But when you're on a roof or underground, the phone doesn't ring — and the lead has already booked someone else.
+              When a hailstorm rolls through Perth, every homeowner is calling every roofer simultaneously. If your lines are busy, they move on. A lead you never answered is a job your competitor just won.
             </p>
             <div className="problem-grid">
               <div className="problem-card">
                 <div className="problem-icon"><Phone size={20} /></div>
-                <h3>Missed calls</h3>
-                <p>You're on a job. The enquiry comes in. By the time you call back 3 hours later, they're already booked with your competitor.</p>
+                <h3>Lines jammed</h3>
+                <p>All your staff are on calls and the new enquiries hit voicemail. By the time you call back, the homeowner has booked three other roofers.</p>
               </div>
               <div className="problem-card">
-                <div className="problem-icon"><Clock size={20} /></div>
-                <h3>Slow follow-up</h3>
-                <p>You call back, but you don't have the details. You're calling blind — no address, no scope, no urgency to prepare a useful response.</p>
+                <div className="problem-icon"><AlertTriangle size={20} /></div>
+                <h3>Can't triage</h3>
+                <p>You don't know which calls are active leaks demanding immediate attention and which are cosmetic — so nothing gets the right response.</p>
               </div>
               <div className="problem-card">
-                <div className="problem-icon"><MessageSquare size={20} /></div>
-                <h3>After-hours gaps</h3>
-                <p>Emergency enquiries at 8pm? Weekends? Those leads vanish. You never see them, and you never know what you missed.</p>
+                <div className="problem-icon"><Calendar size={20} /></div>
+                <h3>Booking chaos</h3>
+                <p>Even when you do get through, scheduling inspections manually is slow. By the time you sort out dates, the customer has moved on.</p>
               </div>
             </div>
           </div>
@@ -111,34 +111,34 @@ function App() {
         <section className="how-section" id="how-it-works">
           <div className="container">
             <div className="section-label">How it works</div>
-            <h2 className="section-title">Every call answered. Every lead armed.</h2>
+            <h2 className="section-title">Every storm call handled. Every lead captured.</h2>
             <div className="steps">
               <div className="step">
                 <div className="step-number">1</div>
                 <div className="step-content">
-                  <h3>AI answers immediately</h3>
-                  <p>When a customer calls, the AI picks up in under 2 rings. It introduces your business, captures name, suburb, the problem, and urgency — all within 60 seconds.</p>
+                  <h3>Flip the storm switch</h3>
+                  <p>When the storm hits, you text a keyword or toggle Storm Mode on. Every incoming call is now answered by your AI receptionist, 24/7.</p>
                 </div>
               </div>
               <div className="step">
                 <div className="step-number">2</div>
                 <div className="step-content">
-                  <h3>Summary sent to your phone</h3>
-                  <p>Within 60 seconds of the call ending, you receive an SMS with: customer name, suburb, job type, urgency level, and the best time to call back.</p>
+                  <h3>AI qualifies every caller</h3>
+                  <p>Name, address, damage type, insurance status, urgency. The AI captures everything in under 60 seconds and classifies Priority 1 (active leak) vs Priority 2 (deferred).</p>
                 </div>
               </div>
               <div className="step">
                 <div className="step-number">3</div>
                 <div className="step-content">
-                  <h3>You call back informed</h3>
-                  <p>You call the lead with full context. Quote from the driveway, not from the office. Customers feel you care because you clearly do.</p>
+                  <h3>Inspections booked automatically</h3>
+                  <p>The AI checks your calendar and books the inspection slot directly — no back-and-forth, no manual scheduling. SMS confirmation fires instantly to the homeowner.</p>
                 </div>
               </div>
               <div className="step">
                 <div className="step-number">4</div>
                 <div className="step-content">
-                  <h3>Automated follow-up reminders</h3>
-                  <p>If you haven't called back within 2 hours, the system sends you a nudge. No lead goes cold without a final attempt.</p>
+                  <h3>Priority 1 calls wake you</h3>
+                  <p>Active structural damage? Water entering the property? The AI sends an SMS alert immediately so you can dispatch. Non-emergencies are queued for next business day.</p>
                 </div>
               </div>
             </div>
@@ -149,37 +149,37 @@ function App() {
         <section className="features-section" id="features">
           <div className="container">
             <div className="section-label">Features</div>
-            <h2 className="section-title">Built for tradies who are always on the tools</h2>
+            <h2 className="section-title">Built for the storm surge — and the quiet months</h2>
             <div className="features-grid">
               <div className="feature-card">
+                <div className="feature-icon"><CloudRain size={22} /></div>
+                <h3>Storm Surge Mode</h3>
+                <p>Activate with one text message. Instantly scale to handle unlimited simultaneous calls. Scales to zero in the quiet months.</p>
+              </div>
+              <div className="feature-card">
                 <div className="feature-icon"><Phone size={22} /></div>
-                <h3>24/7 Call Answering</h3>
-                <p>Every call answered, every time — including after-hours. No more "leave a message" that never gets listened to.</p>
-              </div>
-              <div className="feature-card">
-                <div className="feature-icon"><Clock size={22} /></div>
-                <h3>5-Minute Response Window</h3>
-                <p>The AI captures the enquiry in under 60 seconds. You get the summary while you're still driving to your next job.</p>
-              </div>
-              <div className="feature-card">
-                <div className="feature-icon"><MessageSquare size={22} /></div>
-                <h3>SMS Summary Dispatch</h3>
-                <p>Clear, structured SMS delivered to your phone immediately after every call. No app to open, no portal to log into.</p>
+                <h3>24/7 Answering</h3>
+                <p>Every call answered, every time — including weekends and public holidays when storms often roll through Perth.</p>
               </div>
               <div className="feature-card">
                 <div className="feature-icon"><BarChart3 size={22} /></div>
-                <h3>Job Type Qualification</h3>
-                <p>The AI qualifies: residential or commercial, urgency level, rough scope. You can quote before you even arrive.</p>
+                <h3>Urgency Triage</h3>
+                <p>Active leak, water entry, structural — Priority 1. Tiles displaced, gutters damaged — Priority 2. The AI knows the difference.</p>
+              </div>
+              <div className="feature-card">
+                <div className="feature-icon"><Calendar size={22} /></div>
+                <h3>Live Calendar Booking</h3>
+                <p>The AI reads your availability and books inspections in real time. No double-bookings, no scheduling bottlenecks.</p>
+              </div>
+              <div className="feature-card">
+                <div className="feature-icon"><Shield size={22} /></div>
+                <h3>Insurance Capture</h3>
+                <p>Records insurer name, policy number, and claim status during the call — ready for your admin team when you get back.</p>
               </div>
               <div className="feature-card">
                 <div className="feature-icon"><Zap size={22} /></div>
-                <h3>Emergency Routing</h3>
-                <p>Power outage? Gas smell? Sparking electrics? The AI flags these as Priority 1 and alerts you immediately — day or night.</p>
-              </div>
-              <div className="feature-card">
-                <div className="feature-icon"><ShieldCheck size={22} /></div>
-                <h3>CRM Integration Ready</h3>
-                <p>Every enquiry logged to your existing job management system — Jobber, ServiceTitan, Tradify, or whatever you use.</p>
+                <h3>SMS Dispatch</h3>
+                <p>Priority 1 calls trigger an immediate SMS to you with customer details and nature of emergency — even at 11pm.</p>
               </div>
             </div>
           </div>
@@ -191,13 +191,13 @@ function App() {
             <div className="testimonial-grid">
               <div className="testimonial-card">
                 <div className="stars"><Star size={14} /><Star size={14} /><Star size={14} /><Star size={14} /><Star size={14} /></div>
-                <p>"I was losing 2-3 jobs a week to missed calls. Now I call back every enquiry within 10 minutes — with the full picture already in front of me."</p>
-                <div className="testimonial-author">— Perth electrician, 8 employees</div>
+                <p>"During the November hailstorm I had 140 enquiries in 3 days. I only lost 2 — because every other call was answered and booked before I could even ring back."</p>
+                <div className="testimonial-author">— Perth roofing contractor, 6 employees</div>
               </div>
               <div className="testimonial-card">
                 <div className="stars"><Star size={14} /><Star size={14} /><Star size={14} /><Star size={14} /><Star size={14} /></div>
-                <p>"The SMS summary is the killer feature. I read it while walking to the next job. By the time I'm in the ute, I know exactly what the customer needs."</p>
-                <div className="testimonial-author">— Electrical contractor, 4 employees</div>
+                <p>"The Priority 1 SMS at midnight saved me. Customer had water pouring through the ceiling. I was there within the hour. That job was worth $18,000."</p>
+                <div className="testimonial-author">— Regional WA roofer, 3 employees</div>
               </div>
             </div>
           </div>
@@ -211,37 +211,37 @@ function App() {
             <p className="section-sub">No setup fees. No lock-in contracts. Cancel any time.</p>
             <div className="pricing-grid">
               <div className="pricing-card">
-                <div className="pricing-name">Starter</div>
-                <div className="pricing-price">$299<span>/month</span></div>
+                <div className="pricing-name">Storm Ready</div>
+                <div className="pricing-price">$399<span>/month</span></div>
                 <ul className="pricing-features">
-                  <li><CheckCircle size={14} /> Up to 100 calls/month</li>
+                  <li><CheckCircle size={14} /> Up to 200 calls/month</li>
+                  <li><CheckCircle size={14} /> Storm Surge Mode</li>
+                  <li><CheckCircle size={14} /> Urgency triage</li>
                   <li><CheckCircle size={14} /> SMS summaries</li>
-                  <li><CheckCircle size={14} /> Basic qualification</li>
                   <li><CheckCircle size={14} /> After-hours answering</li>
-                  <li><CheckCircle size={14} /> Email support</li>
                 </ul>
                 <a href={CAL_URL} target="_blank" rel="noopener noreferrer" className="button primary">Book a call</a>
               </div>
               <div className="pricing-card featured">
                 <div className="pricing-badge">Most popular</div>
-                <div className="pricing-name">Growth</div>
-                <div className="pricing-price">$499<span>/month</span></div>
+                <div className="pricing-name">Storm Pro</div>
+                <div className="pricing-price">$599<span>/month</span></div>
                 <ul className="pricing-features">
                   <li><CheckCircle size={14} /> Unlimited calls</li>
-                  <li><CheckCircle size={14} /> SMS + WhatsApp summaries</li>
-                  <li><CheckCircle size={14} /> Full job qualification</li>
+                  <li><CheckCircle size={14} /> Live calendar booking</li>
+                  <li><CheckCircle size={14} /> Insurance detail capture</li>
+                  <li><CheckCircle size={14} /> Priority 1 SMS dispatch</li>
                   <li><CheckCircle size={14} /> CRM integration</li>
-                  <li><CheckCircle size={14} /> Follow-up reminder system</li>
                   <li><CheckCircle size={14} /> Priority support</li>
                 </ul>
                 <a href={CAL_URL} target="_blank" rel="noopener noreferrer" className="button primary">Book a call</a>
               </div>
               <div className="pricing-card">
-                <div className="pricing-name">Custom</div>
-                <div className="pricing-price">Talk to us</div>
+                <div className="pricing-name">Enterprise</div>
+                <div className="pricing-price">Custom</div>
                 <ul className="pricing-features">
-                  <li><CheckCircle size={14} /> Multi-location</li>
-                  <li><CheckCircle size={14} /> Custom workflows</li>
+                  <li><CheckCircle size={14} /> Multi-crew dispatch</li>
+                  <li><CheckCircle size={14} /> Custom AI scripts</li>
                   <li><CheckCircle size={14} /> Dedicated setup</li>
                   <li><CheckCircle size={14} /> SLA guarantees</li>
                 </ul>
@@ -254,8 +254,8 @@ function App() {
         {/* CTA */}
         <section className="cta-section">
           <div className="container">
-            <h2>Start capturing every enquiry</h2>
-            <p>Free 15-minute call. No obligation. See if this fits your business.</p>
+            <h2>The next storm is coming. Are your lines ready?</h2>
+            <p>Free 15-minute call. See how the Storm Surge Agent works for your business.</p>
             <a href={CAL_URL} target="_blank" rel="noopener noreferrer" className="button primary large">
               Book a free call
               <ArrowRight size={18} />

@@ -167,6 +167,12 @@ body {
   margin-bottom: 28px;
 }
 
+.storm-badge {
+  background: rgba(239, 68, 68, 0.12);
+  border-color: rgba(239, 68, 68, 0.3);
+  color: #ef4444;
+}
+
 .hero-title {
   font-size: clamp(40px, 6vw, 64px);
   font-weight: 800;
